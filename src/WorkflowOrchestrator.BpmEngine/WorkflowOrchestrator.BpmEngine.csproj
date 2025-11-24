@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- EventStore.Client package - uncomment when EventStore is available -->
+    <!-- <PackageReference Include="EventStore.Client" Version="22.0.0" /> -->
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.2.0" />
+    <ProjectReference Include="..\WorkflowOrchestrator.Shared\WorkflowOrchestrator.Shared.csproj" />
+    <ProjectReference Include="..\WorkflowOrchestrator.ServiceDefaults\WorkflowOrchestrator.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>
